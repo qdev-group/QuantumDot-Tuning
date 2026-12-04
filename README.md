@@ -70,5 +70,4 @@ converge, SNR × trial; negative = did not converge), `pct_in_tol` (% of scored 
 The scripts only read and plot the measured data in `data/`; they run no simulations.
 
 ## Contact
-
-[Corresponding author, email]
+Leonardo Gaytan - Gaytan@mines.edu
