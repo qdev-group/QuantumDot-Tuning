@@ -69,10 +69,6 @@ converge, SNR × trial; negative = did not converge), `pct_in_tol` (% of scored 
 `figures/` holds one plotting script per figure; `paper_style.py` sets the shared style and output folder.
 The scripts only read and plot the measured data in `data/`; they run no simulations.
 
-## License
-
-[License to be chosen by the authors, e.g. CC BY 4.0 for the data and MIT for the code.]
-
 ## Contact
 
 [Corresponding author, email]
